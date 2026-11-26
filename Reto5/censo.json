@@ -1,0 +1,272 @@
+{
+  "artefacto": "censo",
+  "reto": "ds-reto-s04",
+  "sprint": "sprint4",
+  "generado_en": "2026-11-19T08:39:51.298Z",
+  "contenido": {
+    "artefacto": "censo",
+    "fuente": "People & Culture",
+    "origen": "reto ds-reto-s03 · entrega del propio alumno (intento 1)",
+    "columnas": [
+      "email",
+      "nombre",
+      "tipo",
+      "departamento",
+      "programa",
+      "cohorte",
+      "fecha_alta",
+      "accesos",
+      "satisfaccion"
+    ],
+    "n_personas": 22,
+    "conteo_por_tipo": {
+      "participante": 13,
+      "empleado": 8,
+      "ambos": 1
+    },
+    "personas": [
+      {
+        "email": "alba.requena@bridge.example",
+        "nombre": "Alba Requena",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "fecha_alta": "2026-03-02",
+        "accesos": 1,
+        "satisfaccion": 3.8421052631578947
+      },
+      {
+        "email": "alicia.duran@bridge.example",
+        "nombre": "Alicia Duran",
+        "tipo": "empleado",
+        "departamento": "People & Culture",
+        "programa": null,
+        "cohorte": null,
+        "fecha_alta": "2025-10-02",
+        "accesos": 2,
+        "satisfaccion": null
+      },
+      {
+        "email": "dani.arce@bridge.example",
+        "nombre": "Dani Arce",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-ABR26",
+        "fecha_alta": "2026-04-13",
+        "accesos": 0,
+        "satisfaccion": null
+      },
+      {
+        "email": "diego.varela@bridge.example",
+        "nombre": "Diego Varela",
+        "tipo": "empleado",
+        "departamento": "Engineering & Product",
+        "programa": null,
+        "cohorte": null,
+        "fecha_alta": "2021-11-03",
+        "accesos": 4,
+        "satisfaccion": null
+      },
+      {
+        "email": "elena.cortes@bridge.example",
+        "nombre": "Elena Cortés",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "fecha_alta": "2026-03-02",
+        "accesos": 0,
+        "satisfaccion": 3.8461538461538463
+      },
+      {
+        "email": "elsa.duque@bridge.example",
+        "nombre": "Elsa Duque",
+        "tipo": "empleado",
+        "departamento": "Operations & Cohortes",
+        "programa": null,
+        "cohorte": null,
+        "fecha_alta": "2021-04-30",
+        "accesos": 2,
+        "satisfaccion": null
+      },
+      {
+        "email": "hugo.salas@bridge.example",
+        "nombre": "Hugo Salas",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-ABR26",
+        "fecha_alta": "2026-04-06",
+        "accesos": 0,
+        "satisfaccion": null
+      },
+      {
+        "email": "ivan.tejero@bridge.example",
+        "nombre": "Iván Tejero",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "fecha_alta": "2026-03-02",
+        "accesos": 1,
+        "satisfaccion": 3.625
+      },
+      {
+        "email": "laura.pastor@bridge.example",
+        "nombre": "Laura Pastor",
+        "tipo": "empleado",
+        "departamento": "People & Culture",
+        "programa": null,
+        "cohorte": null,
+        "fecha_alta": "2019-02-12",
+        "accesos": 3,
+        "satisfaccion": null
+      },
+      {
+        "email": "lucia.peral@bridge.example",
+        "nombre": "Lucía Peral",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-ABR26",
+        "fecha_alta": "2026-04-06",
+        "accesos": 0,
+        "satisfaccion": null
+      },
+      {
+        "email": "marta.sanchis@bridge.example",
+        "nombre": "Marta Sanchís",
+        "tipo": "ambos",
+        "departamento": "Operations & Cohortes",
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "fecha_alta": "2023-03-04",
+        "accesos": 4,
+        "satisfaccion": 3.55
+      },
+      {
+        "email": "nerea.iglesias@bridge.example",
+        "nombre": "Nerea Iglesias",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-ABR26",
+        "fecha_alta": "2026-04-07",
+        "accesos": 0,
+        "satisfaccion": null
+      },
+      {
+        "email": "noa.ferran@bridge.example",
+        "nombre": "Noa Ferrán",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "fecha_alta": "2026-03-03",
+        "accesos": 0,
+        "satisfaccion": 3.923076923076923
+      },
+      {
+        "email": "nuria.blanco@bridge.example",
+        "nombre": "Nuria Blanco",
+        "tipo": "empleado",
+        "departamento": "Operations & Cohortes",
+        "programa": null,
+        "cohorte": null,
+        "fecha_alta": "2020-09-07",
+        "accesos": 3,
+        "satisfaccion": null
+      },
+      {
+        "email": "oscar.ibanez@bridge.example",
+        "nombre": "Óscar Ibáñez",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "fecha_alta": "2026-03-04",
+        "accesos": 2,
+        "satisfaccion": 3.58974358974359
+      },
+      {
+        "email": "pau.ferrer@bridge.example",
+        "nombre": "Pau Ferrer",
+        "tipo": "empleado",
+        "departamento": "Engineering & Product",
+        "programa": null,
+        "cohorte": null,
+        "fecha_alta": "2022-05-09",
+        "accesos": 3,
+        "satisfaccion": null
+      },
+      {
+        "email": "rocio.mena@bridge.example",
+        "nombre": "Rocio Mena",
+        "tipo": "empleado",
+        "departamento": "IT",
+        "programa": null,
+        "cohorte": null,
+        "fecha_alta": "2024-01-15",
+        "accesos": 4,
+        "satisfaccion": null
+      },
+      {
+        "email": "ruben.alcaraz@bridge.example",
+        "nombre": "Rubén Alcaraz",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "fecha_alta": "2026-03-02",
+        "accesos": 0,
+        "satisfaccion": 3.525
+      },
+      {
+        "email": "sergio.molina@bridge.example",
+        "nombre": "Sergio Molina",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "fecha_alta": "2026-03-02",
+        "accesos": 0,
+        "satisfaccion": 3.6216216216216215
+      },
+      {
+        "email": "tomas.iriarte@bridge.example",
+        "nombre": "Tomás Iriarte",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "fecha_alta": "2026-03-09",
+        "accesos": 0,
+        "satisfaccion": null
+      },
+      {
+        "email": "vera.montull@bridge.example",
+        "nombre": "Vera Montull",
+        "tipo": "participante",
+        "departamento": null,
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "fecha_alta": "2026-03-05",
+        "accesos": 0,
+        "satisfaccion": 3.6
+      },
+      {
+        "email": "victor.ledesma@bridge.example",
+        "nombre": "Victor Ledesma",
+        "tipo": "empleado",
+        "departamento": "Sales & Partnerships",
+        "programa": null,
+        "cohorte": null,
+        "fecha_alta": "2022-06-01",
+        "accesos": 3,
+        "satisfaccion": null
+      }
+    ]
+  }
+}

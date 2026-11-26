@@ -1,0 +1,98 @@
+[
+ {
+  "usuario": {
+   "correo": "alba.requena@bridge.example",
+   "nombre": "Alba Requena"
+  },
+  "tickets_abiertos": 2,
+  "categoria_frecuente": "acceso"
+ },
+ {
+  "usuario": {
+   "correo": "ivan.tejero@bridge.example",
+   "nombre": "Ivan Tejero"
+  },
+  "tickets_abiertos": 1,
+  "categoria_frecuente": "plataforma"
+ },
+ {
+  "usuario": {
+   "correo": "ruben.alcaraz@bridge.example",
+   "nombre": "Ruben Alcaraz"
+  },
+  "tickets_abiertos": 4,
+  "categoria_frecuente": "plataforma"
+ },
+ {
+  "usuario": {
+   "correo": "hugo.salas@bridge.example",
+   "nombre": "Hugo Salas"
+  },
+  "tickets_abiertos": 3,
+  "categoria_frecuente": "acceso"
+ },
+ {
+  "usuario": {
+   "correo": "vera.montull@bridge.example",
+   "nombre": "Vera Montull"
+  },
+  "tickets_abiertos": 1,
+  "categoria_frecuente": "contenido"
+ },
+ {
+  "usuario": {
+   "correo": "nuria.blanco@bridge.example",
+   "nombre": "Nuria Blanco"
+  },
+  "tickets_abiertos": 2,
+  "categoria_frecuente": "equipo"
+ },
+ {
+  "usuario": {
+   "correo": "rocio.mena@bridge.example",
+   "nombre": "Rocio Mena"
+  },
+  "tickets_abiertos": 5,
+  "categoria_frecuente": "equipo"
+ },
+ {
+  "usuario": {
+   "correo": "Dani.Arce @Bridge.Example",
+   "nombre": "Dani Arce"
+  },
+  "tickets_abiertos": 1,
+  "categoria_frecuente": "contenido"
+ },
+ {
+  "usuario": {
+   "correo": "oscar.ibanez@bridge.example",
+   "nombre": "Oscar Ibanez"
+  },
+  "tickets_abiertos": 2,
+  "categoria_frecuente": "acceso"
+ },
+ {
+  "usuario": {
+   "correo": "soporte@proveedor.example",
+   "nombre": "Soporte Proveedor"
+  },
+  "tickets_abiertos": 7,
+  "categoria_frecuente": "equipo"
+ },
+ {
+  "usuario": {
+   "correo": "diego.varela@bridge.example",
+   "nombre": "Diego Varela"
+  },
+  "tickets_abiertos": 1,
+  "categoria_frecuente": "plataforma"
+ },
+ {
+  "usuario": {
+   "correo": "sergio.molina@bridge.example",
+   "nombre": "Sergio Molina"
+  },
+  "tickets_abiertos": 3,
+  "categoria_frecuente": "acceso"
+ }
+]
