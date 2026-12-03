@@ -1,0 +1,413 @@
+{
+  "artefacto": "dataset_maestro",
+  "reto": "ds-reto-s05",
+  "sprint": "sprint5",
+  "generado_en": "2026-11-27T13:55:01.023Z",
+  "contenido": {
+    "artefacto": "dataset_maestro",
+    "fuente": "aula_csv: Aula virtual (CSV) (2026-02-16), helpdesk_json: Gestor de tickets (JSON) (2026-02-13), tabla_seguimiento: Hoja de Operations (tabla) (2026-02-09)",
+    "origen_censo": "reto ds-reto-s04 · entrega del propio alumno (intento 2)",
+    "columnas": [
+      "email",
+      "nombre",
+      "tipo",
+      "programa",
+      "cohorte",
+      "sesiones_asistidas",
+      "sesiones_totales",
+      "horas_conectado",
+      "tickets_abiertos",
+      "categoria_frecuente",
+      "fecha_matricula",
+      "canal"
+    ],
+    "n_filas": 22,
+    "filas": [
+      {
+        "email": "alba.requena@bridge.example",
+        "nombre": "Alba Requena",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "sesiones_asistidas": 15,
+        "sesiones_totales": 16,
+        "horas_conectado": 24.5,
+        "tickets_abiertos": 2,
+        "categoria_frecuente": "acceso",
+        "fecha_matricula": "2026-03-02",
+        "canal": "web"
+      },
+      {
+        "email": "alicia.duran@bridge.example",
+        "nombre": "Alicia Duran",
+        "tipo": "empleado",
+        "programa": null,
+        "cohorte": null,
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": null,
+        "canal": null
+      },
+      {
+        "email": "dani.arce@bridge.example",
+        "nombre": "Dani Arce",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-ABR26",
+        "sesiones_asistidas": 14,
+        "sesiones_totales": 16,
+        "horas_conectado": 22,
+        "tickets_abiertos": 1,
+        "categoria_frecuente": "contenido",
+        "fecha_matricula": "2026-04-13",
+        "canal": "empresa"
+      },
+      {
+        "email": "diego.varela@bridge.example",
+        "nombre": "Diego Varela",
+        "tipo": "empleado",
+        "programa": null,
+        "cohorte": null,
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 1,
+        "categoria_frecuente": "plataforma",
+        "fecha_matricula": null,
+        "canal": null
+      },
+      {
+        "email": "elena.cortes@bridge.example",
+        "nombre": "Elena Cortés",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "sesiones_asistidas": 12,
+        "sesiones_totales": 16,
+        "horas_conectado": 18.75,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": "2026-03-02",
+        "canal": "web"
+      },
+      {
+        "email": "elsa.duque@bridge.example",
+        "nombre": "Elsa Duque",
+        "tipo": "empleado",
+        "programa": null,
+        "cohorte": null,
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": null,
+        "canal": null
+      },
+      {
+        "email": "hugo.salas@bridge.example",
+        "nombre": "Hugo Salas",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-ABR26",
+        "sesiones_asistidas": 12,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 3,
+        "categoria_frecuente": "acceso",
+        "fecha_matricula": "2026-04-06",
+        "canal": "referido"
+      },
+      {
+        "email": "ivan.tejero@bridge.example",
+        "nombre": "Iván Tejero",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "sesiones_asistidas": 14,
+        "sesiones_totales": 16,
+        "horas_conectado": 21,
+        "tickets_abiertos": 1,
+        "categoria_frecuente": "plataforma",
+        "fecha_matricula": "2026-03-02",
+        "canal": "web"
+      },
+      {
+        "email": "laura.pastor@bridge.example",
+        "nombre": "Laura Pastor",
+        "tipo": "empleado",
+        "programa": null,
+        "cohorte": null,
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": null,
+        "canal": null
+      },
+      {
+        "email": "lucia.peral@bridge.example",
+        "nombre": "Lucía Peral",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-ABR26",
+        "sesiones_asistidas": 15,
+        "sesiones_totales": 16,
+        "horas_conectado": 23.75,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": "2026-04-06",
+        "canal": "web"
+      },
+      {
+        "email": "marta.sanchis@bridge.example",
+        "nombre": "Marta Sanchís",
+        "tipo": "ambos",
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "sesiones_asistidas": 16,
+        "sesiones_totales": 16,
+        "horas_conectado": 28,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": "2026-03-02",
+        "canal": "empresa"
+      },
+      {
+        "email": "nerea.iglesias@bridge.example",
+        "nombre": "Nerea Iglesias",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-ABR26",
+        "sesiones_asistidas": 10,
+        "sesiones_totales": 16,
+        "horas_conectado": 15.5,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": "2026-04-07",
+        "canal": "web"
+      },
+      {
+        "email": "noa.ferran@bridge.example",
+        "nombre": "Noa Ferrán",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "sesiones_asistidas": 16,
+        "sesiones_totales": 16,
+        "horas_conectado": 27.25,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": "2026-03-03",
+        "canal": "referido"
+      },
+      {
+        "email": "nuria.blanco@bridge.example",
+        "nombre": "Nuria Blanco",
+        "tipo": "empleado",
+        "programa": null,
+        "cohorte": null,
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 2,
+        "categoria_frecuente": "equipo",
+        "fecha_matricula": null,
+        "canal": null
+      },
+      {
+        "email": "oscar.ibanez@bridge.example",
+        "nombre": "Óscar Ibáñez",
+        "tipo": "participante",
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "sesiones_asistidas": 11,
+        "sesiones_totales": 16,
+        "horas_conectado": 17.25,
+        "tickets_abiertos": 2,
+        "categoria_frecuente": "acceso",
+        "fecha_matricula": "2026-03-04",
+        "canal": "referido"
+      },
+      {
+        "email": "pau.ferrer@bridge.example",
+        "nombre": "Pau Ferrer",
+        "tipo": "empleado",
+        "programa": null,
+        "cohorte": null,
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": null,
+        "canal": null
+      },
+      {
+        "email": "rocio.mena@bridge.example",
+        "nombre": "Rocio Mena",
+        "tipo": "empleado",
+        "programa": null,
+        "cohorte": null,
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 5,
+        "categoria_frecuente": "equipo",
+        "fecha_matricula": null,
+        "canal": null
+      },
+      {
+        "email": "ruben.alcaraz@bridge.example",
+        "nombre": "Rubén Alcaraz",
+        "tipo": "participante",
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "sesiones_asistidas": 13,
+        "sesiones_totales": 16,
+        "horas_conectado": 19.5,
+        "tickets_abiertos": 4,
+        "categoria_frecuente": "plataforma",
+        "fecha_matricula": "2026-03-02",
+        "canal": "web"
+      },
+      {
+        "email": "sergio.molina@bridge.example",
+        "nombre": "Sergio Molina",
+        "tipo": "participante",
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "sesiones_asistidas": 9,
+        "sesiones_totales": 16,
+        "horas_conectado": 13.5,
+        "tickets_abiertos": 3,
+        "categoria_frecuente": "acceso",
+        "fecha_matricula": "2026-03-02",
+        "canal": "empresa"
+      },
+      {
+        "email": "tomas.iriarte@bridge.example",
+        "nombre": "Tomás Iriarte",
+        "tipo": "participante",
+        "programa": "IA Engineering",
+        "cohorte": "IAE-MAR26",
+        "sesiones_asistidas": 7,
+        "sesiones_totales": 16,
+        "horas_conectado": 10,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": "2026-03-09",
+        "canal": "web"
+      },
+      {
+        "email": "vera.montull@bridge.example",
+        "nombre": "Vera Montull",
+        "tipo": "participante",
+        "programa": "Data Science",
+        "cohorte": "DS-MAR26",
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 1,
+        "categoria_frecuente": "contenido",
+        "fecha_matricula": "2026-03-05",
+        "canal": "web"
+      },
+      {
+        "email": "victor.ledesma@bridge.example",
+        "nombre": "Victor Ledesma",
+        "tipo": "empleado",
+        "programa": null,
+        "cohorte": null,
+        "sesiones_asistidas": null,
+        "sesiones_totales": null,
+        "horas_conectado": null,
+        "tickets_abiertos": 0,
+        "categoria_frecuente": null,
+        "fecha_matricula": null,
+        "canal": null
+      }
+    ],
+    "descartes": [
+      {
+        "fuente": "aula_csv",
+        "clave": "hugo.salas.bridge.example",
+        "motivo": "email_invalido",
+        "fila": {
+          "correo": "hugo.salas.bridge.example",
+          "sesiones_asistidas": 12,
+          "sesiones_totales": 16,
+          "horas_conectado": 18,
+          "ultimo_acceso": "12/02/2026"
+        }
+      },
+      {
+        "fuente": "aula_csv",
+        "clave": "invitado.externo@otra.example",
+        "motivo": "sin_censo",
+        "fila": {
+          "correo": "invitado.externo@otra.example",
+          "sesiones_asistidas": 4,
+          "sesiones_totales": 16,
+          "horas_conectado": 5.5,
+          "ultimo_acceso": "03/02/2026"
+        }
+      },
+      {
+        "fuente": "tabla_seguimiento",
+        "clave": "sergio.molina@bridge.example",
+        "motivo": "duplicado",
+        "fila": {
+          "correo": "sergio.molina@bridge.example",
+          "fecha_matricula": "02/03/2026",
+          "canal": "web",
+          "sesiones_asistidas": 9
+        }
+      },
+      {
+        "fuente": "helpdesk_json",
+        "clave": "soporte@proveedor.example",
+        "motivo": "sin_censo",
+        "fila": {
+          "tickets_abiertos": 7,
+          "categoria_frecuente": "equipo",
+          "correo": "soporte@proveedor.example",
+          "nombre": "Soporte Proveedor"
+        }
+      }
+    ],
+    "conflictos": [
+      {
+        "email": "ivan.tejero@bridge.example",
+        "campo": "sesiones_asistidas",
+        "elegido": 14,
+        "descartado": 12,
+        "fuente_elegida": "aula_csv",
+        "regla": "gana la exportación más reciente"
+      },
+      {
+        "email": "ruben.alcaraz@bridge.example",
+        "campo": "sesiones_asistidas",
+        "elegido": 13,
+        "descartado": 10,
+        "fuente_elegida": "aula_csv",
+        "regla": "gana la exportación más reciente"
+      }
+    ],
+    "balance": {
+      "entradas": {
+        "aula_csv": 14,
+        "helpdesk_json": 12,
+        "tabla_seguimiento": 15
+      },
+      "total_entradas": 41,
+      "aprovechadas": 37,
+      "descartadas": 4,
+      "filas_maestro": 22
+    }
+  }
+}
